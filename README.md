@@ -1,6 +1,6 @@
 # Control your PC from Telegram, with plain English
 
-> GitHub Copilot Dev Day — Abdushakur Bashir
+> GitHub Copilot Dev Day — Abdulaleem Zakariyah
 
 You are sitting at the back of a room. Your laptop is on the table at the front. You pick up your phone, open Telegram, and type `open chrome and go to github.com`. Your laptop does it.
 
